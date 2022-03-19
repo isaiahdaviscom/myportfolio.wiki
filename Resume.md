@@ -3,10 +3,7 @@
 - Website: [isaiahdavis.com](https://www.isaiahdavis.com)
 
 # Personal Statement
-Experienced Web Designer and Developer with a demonstrated ability to create simple, yet
-cutting-edge solutions to sophisticated web-based challenges, including proficiency in today’s
-leading marketing technologies and coding languages such as HTML 5, CSS 3, and JavaScript
-(JQuery).
+Experienced Web Designer and Developer with a demonstrated ability to create simple, yet cutting-edge solutions to sophisticated web-based challenges, including proficiency in today’s leading marketing technologies and coding languages such as HTML 5, CSS 3, and JavaScript (JQuery).
 
 # Education
 
@@ -35,7 +32,7 @@ August 2015 - December 2018
 
 - Created business development templates using Adobe and Microsoft Suites, including for RFPs and in-house PowerPoint presentations
 
-- Created a variety of print and digital marketing collateral using Adobe and Microsoft Suites, including video campaigns 
+- Created a variety of print and digital marketing collateral using Adobe and Microsoft Suites, including video campaigns
 
 - Managed the firm’s social media accounts, including posting firm news and announcements and monitoring analytics, helping to increase follower count and engagement
 
