@@ -1,6 +1,6 @@
 # Contact Information
-- Contact Me: isaiahdavis.com/contact
-- Website: isaiahdavis.com
+- Contact Me: [isaiahdavis.com/contact](https://www.isaiahdavis.com/contact)
+- Website: [isaiahdavis.com](https://www.isaiahdavis.com)
 
 # Personal Statement
 Experienced Web Designer and Developer with a demonstrated ability to create simple, yet
