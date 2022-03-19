@@ -17,10 +17,27 @@ May 2008
 # Work Experience
 ## Web Designer
 Independent Grocers Alliance (IGA), Chicago, IL
-January 2019 - Apr 2021
+January 2019 - April 2021
 
-Created ad campaigns, workflows, dashboard using the HubSpot platform. Conducted generative
-research and increase Net Promoter Score awareness
+- Created ad campaigns, workflows, dashboard using the HubSpot platform. Conducted generative research and increase Net Promoter Score awareness
 
-Wireframed, prototyped, and developed easy-to-use templates and modules in HubSpot, helping to
-increase Marketing Team efficacy to work directly in webpages
+- Wireframed, prototyped, and developed easy-to-use templates and modules in HubSpot, helping to increase Marketing Team efficacy to work directly in webpages
+
+Graphic Designer, Marketing Specialist
+PREMIER Design + Build Group, Chicago, IL
+August 2015 - December 2018
+
+- Developed the firm’s brand guidelines, helping to create consistent design across internal and external communication
+
+- Created business development templates using Adobe and Microsoft Suites, including for RFPs and in-house PowerPoint presentations
+
+- Created a variety of print and digital marketing collateral using Adobe and Microsoft Suites, including video campaigns 
+
+- Managed the firm’s social media accounts, including posting firm news and announcements and monitoring analytics, helping to increase follower count and engagement
+
+Graphic Design Intern
+Chicago Fire Football Club, Chicago, IL
+
+- Professional soccer franchise competing in Major League Soccer as a member of the league's Eastern Conference
+
+- Worked alongside the Creative Brand Director and Senior Designer to create a variety of print and digital marketing collateral
