@@ -23,7 +23,7 @@ January 2019 - April 2021
 
 - Wireframed, prototyped, and developed easy-to-use templates and modules in HubSpot, helping to increase Marketing Team efficacy to work directly in webpages
 
-Graphic Designer, Marketing Specialist
+## Graphic Designer, Marketing Specialist
 PREMIER Design + Build Group, Chicago, IL
 August 2015 - December 2018
 
@@ -35,7 +35,7 @@ August 2015 - December 2018
 
 - Managed the firm’s social media accounts, including posting firm news and announcements and monitoring analytics, helping to increase follower count and engagement
 
-Graphic Design Intern
+## Graphic Design Intern
 Chicago Fire Football Club, Chicago, IL
 
 - Professional soccer franchise competing in Major League Soccer as a member of the league's Eastern Conference
