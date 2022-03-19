@@ -1,3 +1,7 @@
+# Contact Information
+- Contact Me: isaiahdavis.com/contact
+- Website: isaiahdavis.com
+
 # Personal Statement
 Experienced Web Designer and Developer with a demonstrated ability to create simple, yet
 cutting-edge solutions to sophisticated web-based challenges, including proficiency in today’s
