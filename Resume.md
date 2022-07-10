@@ -16,6 +16,14 @@ Associate of Fine Arts (A.A), Liberal Arts
 May 2008
 
 # Work Experience
+## Frontend Developer
+S&C Electric Company, Chicago, IL
+June 2021 - Present
+
+- Monitor company website's core web vitals to improve its Accessibility, SEO, and content quality.
+
+- Wireframed, prototyped, and implemented features to improve the User Experience working in the Optimizely (EPiServer) CMS.
+
 ## Web Designer
 Independent Grocers Alliance (IGA), Chicago, IL
 January 2019 - April 2021
